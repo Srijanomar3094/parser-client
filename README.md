@@ -33,3 +33,4 @@ Tech Notes
 - Central axios client in lib/api.js
 - Status polling with setInterval (1.5s)
 - Graceful handling of 409 on detail via status polling
+# parser-client
